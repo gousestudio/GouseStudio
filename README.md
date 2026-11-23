@@ -1,12 +1,12 @@
 ## Hi there 👋 
 ## - 🔭 I’m currently working on ...
 ### Google Blogger Theme:
-### ` ` Paperpick Blogspot Blog Theme`*`/Template: [(Files,](https://github.com/TechTauba/paperpick-google-blogger-theme) [+ Video tutorial)](https://youtube.com/@TechTauba)
+### ` ` PaperPick Blogspot Blog Theme`*`/Template: [(Files,](https://github.com/TechTauba/paperpick-google-blogger-theme) [+ Video tutorial)](https://youtube.com/@TechTauba)
 #### `  ` `*`For commercial use, please refer to the ['README.md'](https://github.com/TechTauba/paperpick-google-blogger-theme/blob/main/README.md) file.
 ### WordPress Theme & Plugin:
-### ` ` Paperpick WordPress Blog Theme`*`: [(Files,](https://github.com/TechTauba/paperpick-wordpress-theme) [+ Video tutorial)](https://youtube.com/@TechTauba)
+### ` ` PaperPick WordPress Blog Theme`*`: [(Files,](https://github.com/TechTauba/paperpick-wordpress-theme) [+ Video tutorial)](https://youtube.com/@TechTauba)
 #### `  ` `*`For commercial use, please refer to the ['README.md'](https://github.com/TechTauba/paperpick-wordpress-theme/blob/main/README.md) file.
-### ` ` Paperpick WordPress Blog Theme Plugins`*`: [(Files,](https://github.com/TechTauba/paperpick-wordpress-theme-plugins) [+ Video tutorial)](https://youtube.com/@TechTauba)
+### ` ` PaperPick WordPress Blog Theme Plugins`*`: [(Files,](https://github.com/TechTauba/paperpick-wordpress-theme-plugins) [+ Video tutorial)](https://youtube.com/@TechTauba)
 #### `  ` `*`For commercial use, please refer to the ['README.md'](https://github.com/TechTauba/paperpick-wordpress-theme-plugins/blob/main/README.md) file. 
 
 
